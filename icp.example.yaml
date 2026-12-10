@@ -1,0 +1,12 @@
+# Who to prospect. Copy to icp.yaml.
+person_titles: ["founder", "co-founder", "head of marketing", "marketing manager", "growth lead"]
+person_seniorities: ["owner", "founder", "c_suite", "head", "director", "manager"]
+organization_locations: ["Chennai, India", "Bengaluru, India", "Dubai, United Arab Emirates"]
+organization_num_employees_ranges: ["11,50", "51,200"]
+q_organization_keyword_tags: ["ecommerce", "d2c", "saas"]
+per_page: 25
+max_pages: 2
+
+# Simple fit rules applied after sourcing
+require_verified_email: true
+exclude_domains: ["gmail.com", "yahoo.com"]

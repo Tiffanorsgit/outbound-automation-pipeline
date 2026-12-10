@@ -1,0 +1,17 @@
+[
+  {"id": "s1", "first_name": "Priya", "last_name": "Raman", "title": "Founder", "email": "priya@example-d2c.in",
+   "email_status": "verified", "linkedin_url": "https://www.linkedin.com/in/example-1", "city": "Chennai", "country": "India",
+   "organization": {"name": "Example D2C Foods", "website_url": "https://example-d2c.in", "industry": "food & beverages", "estimated_num_employees": 18}},
+  {"id": "s2", "first_name": "Arjun", "last_name": "Menon", "title": "Head of Marketing", "email": "arjun@example-saas.io",
+   "email_status": "verified", "linkedin_url": "", "city": "Bengaluru", "country": "India",
+   "organization": {"name": "Example SaaS", "website_url": "https://example-saas.io", "industry": "computer software", "estimated_num_employees": 74}},
+  {"id": "s3", "first_name": "Sara", "last_name": "Ali", "title": "Marketing Manager", "email": "email_not_unlocked@domain.com",
+   "email_status": "unavailable", "city": "Dubai", "country": "United Arab Emirates",
+   "organization": {"name": "Example Retail", "website_url": "https://example-retail.ae", "industry": "retail", "estimated_num_employees": 40}},
+  {"id": "s4", "first_name": "Karthik", "last_name": "S", "title": "Co-Founder", "email": "karthik.s@gmail.com",
+   "email_status": "verified", "city": "Chennai", "country": "India",
+   "organization": {"name": "Example Studio", "website_url": "", "industry": "design", "estimated_num_employees": 6}},
+  {"id": "s5", "first_name": "Priya", "last_name": "Raman", "title": "Founder", "email": "priya@example-d2c.in",
+   "email_status": "verified", "city": "Chennai", "country": "India",
+   "organization": {"name": "Example D2C Foods", "website_url": "https://example-d2c.in", "industry": "food & beverages", "estimated_num_employees": 18}}
+]
